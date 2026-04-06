@@ -1,0 +1,9 @@
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "title": "Сделать лабораторную",
+  "description": "Проверить создание задачи",
+  "completed": false
+}
+
